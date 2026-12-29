@@ -24,10 +24,10 @@ latest_posts:
   enabled: false
 ---
 
-I am an Assistant Professor of Biochemistry and Molecular Biology at the University of Science and Technology Chittagong (USTC). I received my PhD in Medicinal Chemistry from Rajshahi University in 2025, where I also completed my B.Sc. (Honours) and M.Sc. in Biochemistry and Molecular Biology, securing first position in both.
+I am an Assistant Professor of Biochemistry and Molecular Biology at the **University of Science and Technology Chittagong (USTC), Bangladesh**. I received my PhD in Medicinal Chemistry and I also completed my B.Sc. (Honours) and M.Sc. in Biochemistry and Molecular Biology, University of Rajshahi securing **first position in both examinations**.
 
-My research includes the antioxidant and anticancer properties of polysaccharides from medicinal mushrooms such as *Ganoderma lucidum* and *Pleurotus ostreatus*, computational approaches to vaccine design, and clinical and epidemiological studies.
+My research focuses on the antioxidant and anticancer properties of polysaccharides from medicinal mushrooms, particularly *Ganoderma lucidum* and *Pleurotus ostreatus*, computational approaches to vaccine design, and clinical and epidemiological studies. I am also involved in genomics and bioinformatics research, including **Whole-Exome Sequencing (WES), transcriptomics, pan-genomics, partial Whole-Genome Sequencing (WGS), and 16S rRNA gene analysis**. My computational skills include **R, Python, and bioinformatics-driven data analysis**.
 
-As a teacher, I follow Outcome-Based Education (OBE) and combine theory with hands-on training in ELISA, RT-PCR, immunoassays and clinical biochemistry. I also work on laboratory quality management (ISO 15189:2022) and biostatistics using SPSS, R and GraphPad Prism.
+As an educator, I follow **Outcome-Based Education (OBE)** principles, integrating theoretical knowledge with hands-on practical training in ELISA, RT-PCR, immunoassays, and clinical biochemistry. I also work in laboratory quality management, particularly **ISO 15189:2022**, and biostatistical analysis using SPSS, R, and GraphPad Prism.
 
-**Research interests:** Natural product chemistry · Cancer biology · Molecular diagnostics · Computer-aided drug design · Biostatistics
+**Research Interests:** Natural Product Chemistry · Cancer Biology · Cancer Genomics · Transcriptomics · Molecular Diagnostics · Computational Biology · Computer-Aided Drug Design · Pan-Genomics · Biostatistics.
